@@ -1,19 +1,14 @@
 {
-  "data_month": "August 2026",
-  "index_value": 108.5,
-  "momentum": 73,
-  "labor_utilization": 98.5,
+  "data_month": "September 2026",
+  "index_value": 108.4,
+  "momentum": 70,
+  "labor_utilization": 97.4,
   "regime": "Flat",
-  "avg_growth_3m_pct": 0.15,
-  "above_peak": 5.8,
+  "avg_growth_3m_pct": 0.13,
+  "above_peak": 5.7,
   "pre_rec_peak": 102.7,
-  "blurb": "As of August 2026, the Piedmont Triad Economic Activity Index stands at 108.5 — 8.5 points above the 2019 baseline and 5.8 points above the pre-recession peak of 102.7 recorded in 2007, the highest level in the index’s history. The region is in a Flat phase. Growth Momentum is 73 out of 100, above the 50-point neutral threshold, indicating growth is running faster than the historical norm. Labor Utilization stands at 98.5, 1.5 points below the 2019 baseline.",
+  "blurb": "As of September 2026, the Piedmont Triad Economic Activity Index stands at 108.4 — 8.4 points above the 2019 baseline and 5.7 points above the pre-recession peak of 102.7 recorded in 2007, the highest level in the index’s history. The region is in a Flat phase. Growth Momentum is 70 out of 100, above the 50-point neutral threshold, indicating growth is running faster than the historical norm. Labor Utilization stands at 97.4, 2.6 points below the 2019 baseline.",
   "sparkline": [
-    {
-      "quarter": "2024-Q3",
-      "date": "2024-09",
-      "value": 105.69
-    },
     {
       "quarter": "2024-Q4",
       "date": "2024-12",
@@ -48,6 +43,11 @@
       "quarter": "2026-Q2",
       "date": "2026-06",
       "value": 108.03
+    },
+    {
+      "quarter": "2026-Q3",
+      "date": "2026-09",
+      "value": 108.44
     }
   ]
 }
